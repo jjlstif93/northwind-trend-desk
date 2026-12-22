@@ -7,6 +7,7 @@ from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from strategy import trend_score, target_weights, guard_scale, make_tag, purity_ok
 API="https://api.predicted.gg"
+MIN_TAGGED_FILLS=12  # race gate is 10 window fills; staged tranches target 12+
 CLASS=os.environ["RACE_CLASS"]; SYMBOLS=os.environ["SYMBOLS"].split(",")
 COMMIT8=os.environ["COMMIT8"]; POLL=int(os.environ.get("POLL_SEC","1200"))
 END=datetime.fromisoformat(os.environ["END_UTC"]); FLATTEN=datetime.fromisoformat(os.environ["FLATTEN_UTC"])
@@ -83,7 +84,7 @@ def tick(state,force_flat=False):
     if scale>0: state["tranches_done"]=min(4,state["tranches_done"]+1)
     save_state(state)
 def main():
-    state=load_state(); log("START",CLASS,SYMBOLS,"commit8",COMMIT8,"seq",state["seq"])
+    state=load_state(); log("START",CLASS,SYMBOLS,"commit8",COMMIT8,"seq",state["seq"],"min_tagged_fills",MIN_TAGGED_FILLS)
     while True:
         now=datetime.now(timezone.utc)
         if now>=END: log("END"); return
