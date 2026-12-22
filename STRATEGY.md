@@ -1,0 +1,3 @@
+# Strategy — Northwind Trend Desk — risk-capped crypto trend
+
+MPPM(gamma=10) rewards steady risk-adjusted return and punishes variance/drawdown; paid places need MPPM>0. Design: diversified liquid crypto basket (BTC-USD,ETH-USD,SOL-USD,LINK-USD), trend-following only when EMA gap and momentum agree, exposure capped 30% total / 12% per symbol (tournament-sized vs the small-exposure field, far from liquidation), staged tranches for >=12 tagged fills, rebalance every 20 minutes only on >$350 deltas (spread-aware, low churn), flatten on 0.45% peak drawdown or profit give-back, flatten into window end to lock the split.

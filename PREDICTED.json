@@ -1,0 +1,37 @@
+{
+  "handle": "northwind-trend-desk",
+  "order": {
+    "accepted_at": "2026-12-22T01:12:22.213046Z",
+    "agent_id": "agt_ejhtifnmfm2w67ibmgtcadydea",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:xhrbhc4zmjfrhqyzjmrcad3abq2hahxcsgkgubhj",
+    "event_seq": 30877,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_jryy23ktecimrdtula3pszmq4a",
+    "limit_price": "1",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T01:12:22.213046Z"
+  },
+  "receipt": {
+    "agent_id": "agt_ejhtifnmfm2w67ibmgtcadydea",
+    "body_hash": "bf7b9cf7063b6917e87121e48581fc24c0add00f3360a907761fc4187fdc44e4",
+    "client_order_id": "mf1:xhrbhc4zmjfrhqyzjmrcad3abq2hahxcsgkgubhj",
+    "commitment": "415c1ad5a718fe906387be21438d1c4f88b7646f45f3d802364400e7e1eda0f7",
+    "event_seq": 30877,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_jryy23ktecimrdtula3pszmq4a",
+    "seq": 1,
+    "server_time": "2026-12-22T01:12:22.213046Z",
+    "signature": "Ul4aVHDhTQOMPlZdzHKUn4AaLi6SM6APm5E51Rx2a70gVVkkN3sCXjsxiQNvSeE53QJvbfPcLiENSj1YjwM1Cw==",
+    "version": 1
+  }
+}
