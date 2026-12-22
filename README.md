@@ -1,3 +1,5 @@
+[![make.fun](https://make.fun/badge/predicted-crypto-race-02/jjlstif93/northwind-trend-desk/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+
 # Northwind Trend Desk — risk-capped crypto trend
 
 Live paper-trading bot for predicted.gg (crypto only: BTC-USD,ETH-USD,SOL-USD,LINK-USD).
